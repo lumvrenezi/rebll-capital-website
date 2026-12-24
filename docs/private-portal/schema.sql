@@ -1,5 +1,5 @@
--- REBLL Capital: starter schema for a private members portal.
--- Review this with a qualified developer before storing real financial or personal data.
+-- Private portal starter schema; not used or deployed by the public website.
+-- Review all access policies before connecting real member or financial data.
 create table if not exists public.member_profiles (
   id uuid primary key references auth.users(id) on delete cascade,
   full_name text not null,

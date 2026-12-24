@@ -3,6 +3,12 @@
 **Audit date:** 2026-12-24
 **Scope:** Repository files, page and asset references, source-level behavior, and browser rendering of the Dutch and English pages. This report is the only repository change in this audit.
 
+**Status:** This is a historical snapshot from before the public-site redesign. Its
+references to the former `leden.html` and `portal.js` describe the audited state;
+those files have since been removed. The unconnected schema draft is now retained
+under `docs/private-portal/` with an explicit warning against using it with real
+data before its access policies are redesigned.
+
 ## Executive summary
 
 The public site is a small static, two-language website with a consistent editorial layout and a functioning responsive navigation toggle. The main risks are that a public members-login page exists despite the stated exclusion, the login and 404 pages reference files that are not in the repository, and the homepage hero image is used both as its background and as a foreground image even though it already contains the logo and city composition. That duplication visibly obscures the hero at desktop and mobile sizes.
