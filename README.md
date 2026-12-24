@@ -1,23 +1,21 @@
-# REBLL Capital — bijgewerkte website
+# REBLL Capital — production website package
 
-## Inhoud
-- `index.html` — Nederlandstalige homepage en publieke informatie
-- `en.html` — Engelse versie
-- `assets/style.css` — volledige huisstijl en responsive vormgeving
-- `assets/site.js` — mobiele navigatie en jaartal
-- `assets/images/` — hero- en ondersteunende beelden
+## Files
+- `index.html` — Dutch public website
+- `en.html` — English public website
+- `style.css` — complete responsive visual system; both HTML pages load this exact root-level path
+- `site.js` — mobile navigation and dynamic copyright year
+- `hero-rebll.png`, `architecture.png`, `boardroom.png`, `city-waterfront.png`, `city-night.png`, `city-architecture.png` — visual assets
+- `favicon.svg` — browser icon
 
-## Wat is aangepast
-- Contactpagina, contactsectie en e-mailverwijzingen verwijderd.
-- Ledenlogin, ledenpagina, portal-script en Supabase-starterschema verwijderd.
-- Individuele namen en functies van leden verwijderd.
-- Geen verwijzingen naar een login of private portal in de publieke navigatie.
-- Nieuwe beeldgerichte homepage met REBLL-logo, skyline en slogan “FIVE MINDS. ONE VISION.”
-- Nederlandstalige en Engelstalige versie behouden.
-- Lato-typografie behouden, met beeld- en motionrichtlijnen in de vernieuwde brand guidelines.
+## Design and content
+- Midnight Navy `#162639`, Signature Gold `#C7A45D`, Warm Ivory `#F7F5F0`, Deep Ink `#101B27`.
+- Lato is the sole website typeface; Georgia is used only inside the small monogram symbol as a fallback visual detail.
+- Premium editorial layout, cinematic branded hero, restrained motion, responsive navigation and reduced-motion support.
+- No named members, contact page, email address, member login, portal, dashboard, or personal/financial data.
+- Public copy is informational; no return promise or individual investment advice.
 
-## Publiceren via Cloudflare Pages
-Vervang de bestaande repositorybestanden door de inhoud van deze map. De hoofdmap bevat `index.html` en `en.html`. Bij een gekoppelde GitHub-repository zal Cloudflare Pages na de commit automatisch opnieuw deployen. Controleer daarna `https://rebll.eu` en `https://rebll.eu/en.html`.
+## Important deployment note
+Keep the files in the repository root exactly as supplied. The HTML references `style.css`, `site.js` and image files by root-relative names. Do not upload only the HTML files and do not move CSS or images into a subfolder unless all paths are changed too.
 
-## Belangrijk
-Dit pakket bevat alleen de publieke website. Er is geen ledenlogin, dashboard of opslag van financiële gegevens. De website is informatief en bevat geen beleggingsadvies of rendementsbelofte.
+For GitHub: upload/replace all files in this package at the repository root, including the image files and `favicon.svg`, then commit to the branch configured as the Cloudflare Pages production branch (normally `main`). Do not delete the whole repository or edit DNS. After Cloudflare finishes deployment, check both `https://rebll.eu/` and `https://rebll.eu/en.html`.
